@@ -1,0 +1,3 @@
+# Minecraft EULA accepted by the server owner in this session on 2026-11-05.
+# https://aka.ms/MinecraftEULA
+eula=true
